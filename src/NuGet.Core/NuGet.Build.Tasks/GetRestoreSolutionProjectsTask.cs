@@ -14,6 +14,7 @@ namespace NuGet.Build.Tasks
     /// <summary>
     /// Convert .metaproj paths to project paths.
     /// </summary>
+    [MSBuildMultiThreadableTask]
     public class GetRestoreSolutionProjectsTask : Microsoft.Build.Utilities.Task
     {
         private const string MetaProjExtension = ".metaproj";
